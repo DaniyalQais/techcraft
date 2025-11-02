@@ -43,6 +43,17 @@ const Services: React.FC = () => {
       timeline: '1-2 weeks',
       popular: false,
       badge: 'Best Value'
+    },
+    {
+      icon: '🗄️',
+      title: 'Backend Development',
+      description: 'Robust backend systems and REST/GraphQL APIs using Python frameworks with authentication, databases, and cloud deployment.',
+      features: ['FastAPI & Django', 'REST/GraphQL APIs', 'Authentication & Security', 'Database Design', 'Cloud Deployment'],
+      color: 'from-amber-500 to-amber-600',
+      price: '$1500',
+      timeline: '2-8 weeks',
+      popular: false,
+      badge: 'Python APIs'
     }
   ];
 
